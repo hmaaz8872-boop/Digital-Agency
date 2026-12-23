@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.logo span,
+footer span {
+    color: #e5b900;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e5b900;
+}
+
+.heading {
+    text-align: center;
+    padding: 65px 20px;
+    background: #fff9e5;
+}
+
+.heading h1 {
+    font-size: 45px;
+}
+
+.heading span {
+    color: #e5b900;
+}
+
+.heading p {
+    color: #666;
+    margin-top: 10px;
+}
+
+.services {
+    padding: 60px 7%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #ddd;
+}
+
+.card h1 {
+    background: #ffdc42;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+.card h2 {
+    margin: 15px 0;
+    font-size: 20px;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.cta {
+    text-align: center;
+    padding: 50px 20px;
+    background: #ffdc42;
+}
+
+.btn {
+    display: inline-block;
+    background: black;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 7%;
+}
+
+@media only screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        text-align: center;
+        line-height: 2.5;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .services {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+}
+
+@media only screen and (max-width: 500px) {
+
+    .services {
+        grid-template-columns: 1fr;
+    }
+
+}
